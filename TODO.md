@@ -1,0 +1,4 @@
+- [ ] Proper date handling for each format
+- [ ] Check for separator in profile fields
+- [ ] Recognize when field rewriting rules are used
+- [ ] Represent multiple-valued fields using nested child elements
